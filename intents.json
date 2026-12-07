@@ -1,0 +1,98 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey there",
+        "good morning",
+        "good evening",
+        "is anyone there"
+      ],
+      "responses": [
+        "Hello! Welcome to Customer Support. How can I help you today?",
+        "Hi there! Ask me about orders, shipping, returns, or payments."
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order",
+        "track my package",
+        "check order status",
+        "when will my order arrive",
+        "has my item shipped yet"
+      ],
+      "responses": [
+        "To check your order status, please share your 5-to-8 digit order number (for example: 'Track order #48291')."
+      ]
+    },
+    {
+      "tag": "shipping_time",
+      "patterns": [
+        "how long does shipping take",
+        "delivery time",
+        "shipping options",
+        "do you offer express shipping",
+        "when do you deliver"
+      ],
+      "responses": [
+        "Standard shipping takes 3-5 business days, and express shipping takes 1-2 business days."
+      ]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": [
+        "how do I return an item",
+        "what is your return policy",
+        "I want a refund",
+        "my product arrived damaged",
+        "can I exchange my order"
+      ],
+      "responses": [
+        "You can return unused items within 30 days of delivery for a full refund or free exchange. Refunds process within 5 business days."
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": [
+        "what payment methods do you accept",
+        "can I pay with UPI",
+        "do you accept credit cards",
+        "cash on delivery available",
+        "how can I pay"
+      ],
+      "responses": [
+        "We accept credit/debit cards, UPI, net banking, and Cash on Delivery on orders under ₹5,000."
+      ]
+    },
+    {
+      "tag": "contact_support",
+      "patterns": [
+        "talk to a human",
+        "connect me to an agent",
+        "customer care phone number",
+        "support email",
+        "I need live help"
+      ],
+      "responses": [
+        "You can reach a live support agent at support@example.com or call +1-800-555-0199 (Mon-Fri, 9 AM - 6 PM)."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "thanks for the help",
+        "thank you",
+        "see you later"
+      ],
+      "responses": [
+        "You're welcome! Have a great day.",
+        "Glad I could help! Reach out anytime if you need anything else."
+      ]
+    }
+  ]
+}
